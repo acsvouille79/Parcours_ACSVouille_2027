@@ -62,7 +62,9 @@ img {
   display: block;
   width: 100%;
   max-width: 1100px;
-  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 30%;
   margin: 0 auto;
   border-radius: 8px;
 }
