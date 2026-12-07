@@ -1,58 +1,72 @@
 [
   {
-    "date": "6 Septembre",
+    "date": "3 janvier",
     "label": "Parcours A",
-    "km": "93 km",
-    "num": 80,
-    "garmin": "https://connect.garmin.com/app/course/461030000"
+    "km": "72 km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/415965129"
   },
   {
-    "date": "6 Septembre",
+    "date": "3 janvier",
     "label": "Parcours B",
-    "km": "85 km",
-    "num": 81,
-    "garmin": "https://connect.garmin.com/app/course/461031013"
+    "km": "57 km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/415965446"
   },
   {
-    "date": "13 Septembre",
+    "date": "10 janvier",
     "label": "Parcours A",
-    "km": "93 km",
-    "num": 82,
-    "garmin": "https://connect.garmin.com/app/course/461032897"
+    "km": "67 km",
+    "num": 3,
+    "garmin": "https://connect.garmin.com/app/course/532587669"
   },
   {
-    "date": "13 Septembre",
+    "date": "10 janvier",
     "label": "Parcours B",
-    "km": "77 km",
-    "num": 83,
-    "garmin": "https://connect.garmin.com/app/course/461033037"
+    "km": "63 km",
+    "num": 4,
+    "garmin": "https://connect.garmin.com/app/course/532588002"
   },
   {
-    "date": "20 Septembre",
+    "date": "17 janvier",
     "label": "Parcours A",
-    "km": "88 km",
-    "num": 84,
-    "garmin": "https://connect.garmin.com/app/course/461033755"
+    "km": "74 km",
+    "num": 5,
+    "garmin": "https://connect.garmin.com/app/course/532590366"
   },
   {
-    "date": "20 Septembre",
+    "date": "17 janvier",
     "label": "Parcours B",
-    "km": "68 km",
-    "num": 85,
-    "garmin": "https://connect.garmin.com/app/course/461036260"
+    "km": "69 km",
+    "num": 6,
+    "garmin": "https://connect.garmin.com/app/course/532590917"
   },
   {
-    "date": "27 Septembre",
+    "date": "24 janvier",
     "label": "Parcours A",
-    "km": "86 km",
-    "num": 86,
-    "garmin": "https://connect.garmin.com/app/course/461068661"
+    "km": "79 km",
+    "num": 7,
+    "garmin": "https://connect.garmin.com/app/course/532593374"
   },
-  {
-    "date": "27 Septembre",
+    {
+    "date": "24 janvier",
     "label": "Parcours B",
-    "km": "66 km",
-    "num": 87,
-    "garmin": "https://connect.garmin.com/app/course/461041389"
+    "km": "61 km",
+    "num": 8,
+    "garmin": "https://connect.garmin.com/app/course/532593719"
+  },
+    {
+    "date": "31 janvier",
+    "label": "Parcours A",
+    "km": "75 km",
+    "num": 9,
+    "garmin": "https://connect.garmin.com/app/course/532594691"
+  },
+    {
+    "date": "31 janvier",
+    "label": "Parcours B",
+    "km": "69 km",
+    "num": 10,
+    "garmin": "https://connect.garmin.com/app/course/532594869"
   }
 ]

@@ -14,8 +14,8 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbo
 const cache = {};
 
 function loadPage(page) {
-  const fichiers = ['juillet','aout','septembre','octobre','novembre','decembre'];
-  const mois = ['Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
+  const fichiers = ['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
+  const mois = ['Janvier','Fevrier','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
   const i = fichiers.indexOf(page);
 
   if (cache[page]) {
@@ -37,7 +37,7 @@ function loadPage(page) {
 }
 
 function setActiveNav(page) {
-  const fichiers = ['juillet','aout','septembre','octobre','novembre','decembre'];
+  const fichiers = ['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
   const i = fichiers.indexOf(page);
 
   document.querySelectorAll('nav a').forEach((a,j) => {
