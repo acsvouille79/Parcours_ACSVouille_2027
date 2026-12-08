@@ -73,7 +73,7 @@ function renderPage(data) {
       html += '<div class="card">';
       html += '<div class="card-header"><span class="parcours-label">' + p.label + '</span><span class="km-badge">' + p.km + '</span></div>';
       html += '<div class="card-img-wrap" onclick="openLightbox(this)" data-caption="' + date + ' — ' + p.label + ' (' + p.km + ')">';
-      html += '<img src="images/' + p.num + '.PNG" alt="' + p.label + ' - ' + date + '"></div>';
+      html += '<img src="images/' + p.num + '.png" alt="' + p.label + ' - ' + date + '"></div>';
       html += '<div class="hint">Cliquez sur la carte pour agrandir</div>';
       html += '<div class="card-footer">';
       html += '<a class="btn-garmin" href="' + p.garmin + '" target="_blank">&#128506; Voir sur Garmin</a>';
