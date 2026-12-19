@@ -1,5 +1,5 @@
 [
-   {
+  {
     "date": "1 novembre",
     "label": "Parcours A",
     "km": " km",
@@ -8,6 +8,76 @@
   },
   {
     "date": "1 novembre",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "7 novembre",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "7 novembre",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "11 novembre",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "11 novembre",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "14 novembre",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "14 novembre",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "21 novembre",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "21 novembre",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "28 novembre",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "28 novembre",
     "label": "Parcours B",
     "km": " km",
     "num": 2,

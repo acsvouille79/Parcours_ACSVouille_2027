@@ -3,14 +3,70 @@
     "date": "1 août",
     "label": "Parcours A",
     "km": " km",
-    "num": 1,
+    "num": 100,
     "garmin": "https://connect.garmin.com/app/course/"
   },
   {
     "date": "1 août",
     "label": "Parcours B",
     "km": " km",
-    "num": 2,
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "8 août",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "8 août",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "15 août",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "15 août",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "22 août",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "22 août",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "29 août",
+    "label": "Parcours A",
+    "km": " km",
+    "num": 100,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "29 août",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 100,
     "garmin": "https://connect.garmin.com/app/course/"
   }
 ]
