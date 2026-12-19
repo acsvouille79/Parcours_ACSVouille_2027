@@ -13,44 +13,6 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbo
 
 const cache = {};
 
-// function loadPage(page) {
-//   const fichiers = ['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
-//   const mois = ['Janvier','Fevrier','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
-//   const i = fichiers.indexOf(page);
-
-//   if (cache[page]) {
-//     document.title = 'ACS Vouillé 79 — ' + mois[i];
-//     document.querySelector('.mois-titre span').textContent = mois[i];
-//     renderPage(cache[page]);
-//     return;
-//   }
-
-//   // Charger les données du mois
-//   fetch('data/' + page + '.json')
-//     .then(r => r.json())
-//     .then(data => {
-//       cache[page] = data;
-//       document.title = 'ACS Vouillé 79 — ' + mois[i];
-//       document.querySelector('.mois-titre span').textContent = mois[i];
-//       renderPage(data);
-//     });
-// }
-
-// function setActiveNav(page) {
-//   const fichiers = ['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
-//   const i = fichiers.indexOf(page);
-
-//   document.querySelectorAll('nav a').forEach((a,j) => {
-//     a.classList.toggle('active', j === i);
-//   });
-// }
-
-// function initPage(page) {
-//     setActiveNav(page);
-//     loadPage(page);
-//     document.body.classList.add("ready");
-// }
-
 const FICHIERS = ['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
 const MOIS = ['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
 
