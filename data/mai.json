@@ -1,10 +1,17 @@
 [
   {
-    "date": "1 janvier",
+    "date": "1 mai",
     "label": "Parcours A",
-    "km": ".. km",
-    "num": 80,
-    "garmin": "https://connect.garmin.com/app/course/461030000"
+    "km": " km",
+    "num": 1,
+    "garmin": "https://connect.garmin.com/app/course/"
+  },
+  {
+    "date": "1 mai",
+    "label": "Parcours B",
+    "km": " km",
+    "num": 2,
+    "garmin": "https://connect.garmin.com/app/course/"
   }
  
 ]
