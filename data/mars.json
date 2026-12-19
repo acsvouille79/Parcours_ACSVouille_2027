@@ -1,10 +1,59 @@
 [
   {
-    "date": "1 janvier",
+    "date": "7 mars",
     "label": "Parcours A",
-    "km": ".. km",
-    "num": 80,
-    "garmin": "https://connect.garmin.com/app/course/461030000"
+    "km": "90 km",
+    "num": 19,
+    "garmin": "https://connect.garmin.com/app/course/532672603"
+  },
+    {
+    "date": "7 mars",
+    "label": "Parcours B",
+    "km": "74 km",
+    "num": 20,
+    "garmin": "https://connect.garmin.com/app/course/532673331"
+  },
+    {
+    "date": "14 mars",
+    "label": "Parcours A",
+    "km": "96 km",
+    "num": 21,
+    "garmin": "https://connect.garmin.com/app/course/535197033"
+  },
+    {
+    "date": "14 mars",
+    "label": "Parcours B",
+    "km": "83 km",
+    "num": 22,
+    "garmin": "https://connect.garmin.com/app/course/532674878"
+  },
+    {
+    "date": "21 mars",
+    "label": "Parcours A",
+    "km": "87 km",
+    "num": 23,
+    "garmin": "https://connect.garmin.com/app/course/532682527"
+  },
+    {
+    "date": "21 mars",
+    "label": "Parcours B",
+    "km": "79 km",
+    "num": 24,
+    "garmin": "https://connect.garmin.com/app/course/532682815"
+  },
+    {
+    "date": "28 mars",
+    "label": "Parcours A",
+    "km": "78 km",
+    "num": 25,
+    "garmin": "https://connect.garmin.com/app/course/532687005"
+  },
+    {
+    "date": "28 mars",
+    "label": "Parcours B",
+    "km": "72 km",
+    "num": 26,
+    "garmin": "https://connect.garmin.com/app/course/532687275"
   }
  
 ]
