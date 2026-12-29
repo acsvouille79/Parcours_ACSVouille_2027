@@ -2,71 +2,71 @@
     {
     "date": "4 juillet",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "101 km",
+    "num": 63,
+    "garmin": "https://connect.garmin.com/app/course/536982587"
   },
   {
     "date": "4 juillet",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "89 km",
+    "num": 64,
+    "garmin": "https://connect.garmin.com/app/course/536981350"
   },
       {
     "date": "11 juillet",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "81 km",
+    "num": 65,
+    "garmin": "https://connect.garmin.com/app/course/536983613"
   },
   {
     "date": "11 juillet",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "76 km",
+    "num": 66,
+    "garmin": "https://connect.garmin.com/app/course/536983787"
   },
       {
     "date": "14 juillet",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "99 km",
+    "num": 67,
+    "garmin": "https://connect.garmin.com/app/course/537002223"
   },
   {
     "date": "14 juillet",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "87 km",
+    "num": 68,
+    "garmin": "https://connect.garmin.com/app/course/537002653"
   },
       {
     "date": "18 juillet",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "100 km",
+    "num": 69,
+    "garmin": "https://connect.garmin.com/app/course/537003847"
   },
   {
     "date": "18 juillet",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "86 km",
+    "num": 70,
+    "garmin": "https://connect.garmin.com/app/course/537004013"
   },
       {
     "date": "25 juillet",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "97 km",
+    "num": 71,
+    "garmin": "https://connect.garmin.com/app/course/537005039"
   },
     {
     "date": "25 juillet",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "89 km",
+    "num": 72,
+    "garmin": "https://connect.garmin.com/app/course/537005204"
   }
 ]

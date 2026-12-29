@@ -2,57 +2,57 @@
   {
     "date": "6 juin",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "79 km",
+    "num": 55,
+    "garmin": "https://connect.garmin.com/app/course/536958650"
   },
   {
     "date": "6 juin",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "65 km",
+    "num": 56,
+    "garmin": "https://connect.garmin.com/app/course/536959571"
   },
   {
     "date": "13 juin",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "99 km",
+    "num": 57,
+    "garmin": "https://connect.garmin.com/app/course/536960582"
   },
   {
     "date": "13 juin",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "89 km",
+    "num": 58,
+    "garmin": "https://connect.garmin.com/app/course/536960777"
   },
   {
     "date": "20 juin",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "100 km",
+    "num": 59,
+    "garmin": "https://connect.garmin.com/app/course/536961815"
   },
   {
     "date": "20 juin",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "87 km",
+    "num": 60,
+    "garmin": "https://connect.garmin.com/app/course/536962319"
   },
   {
     "date": "27 juin",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "93 km",
+    "num": 61,
+    "garmin": "https://connect.garmin.com/app/course/536963649"
   },
   {
     "date": "27 juin",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "87 km",
+    "num": 62,
+    "garmin": "https://connect.garmin.com/app/course/536963850"
   }
 ]
