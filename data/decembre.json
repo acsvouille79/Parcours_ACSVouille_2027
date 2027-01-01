@@ -2,71 +2,57 @@
   {
     "date": "5 décembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "75 km",
+    "num": 113,
+    "garmin": "https://connect.garmin.com/app/course/537456401"
   },
   {
     "date": "5 décembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "65 km",
+    "num": 114,
+    "garmin": "https://connect.garmin.com/app/course/537456639"
   },
   {
     "date": "12 décembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "79 km",
+    "num": 115,
+    "garmin": "https://connect.garmin.com/app/course/537457336"
   },
   {
     "date": "12 décembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "66 km",
+    "num": 116,
+    "garmin": "https://connect.garmin.com/app/course/537457721"
   },
   {
     "date": "19 décembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "73 km",
+    "num": 117,
+    "garmin": "https://connect.garmin.com/app/course/537458992"
   },
   {
     "date": "19 décembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
-  },
-  {
-    "date": "25 décembre",
-    "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
-  },
-  {
-    "date": "25 décembre",
-    "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "68 km",
+    "num": 118,
+    "garmin": "https://connect.garmin.com/app/course/537459221"
   },
   {
     "date": "26 décembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "66 km",
+    "num": 119,
+    "garmin": "https://connect.garmin.com/app/course/537448001"
   },
   {
     "date": "26 décembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "54 km",
+    "num": 120,
+    "garmin": "https://connect.garmin.com/app/course/537448277"
   }
 ]

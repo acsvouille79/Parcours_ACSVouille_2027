@@ -2,57 +2,57 @@
   {
     "date": "5 septembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "90 km",
+    "num": 83,
+    "garmin": "https://connect.garmin.com/app/course/537301224"
   },
   {
     "date": "5 septembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "81 km",
+    "num": 84,
+    "garmin": "https://connect.garmin.com/app/course/537302667"
   },
   {
     "date": "12 septembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "86 km",
+    "num": 85,
+    "garmin": "https://connect.garmin.com/app/course/537303393"
   },
   {
     "date": "12 septembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "80 km",
+    "num": 86,
+    "garmin": "https://connect.garmin.com/app/course/537303846"
   },
   {
     "date": "19 septembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "93 km",
+    "num": 87,
+    "garmin": "https://connect.garmin.com/app/course/537305336"
   },
   {
     "date": "19 septembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "77 km",
+    "num": 88,
+    "garmin": "https://connect.garmin.com/app/course/537305790"
   },
   {
     "date": "26 septembre",
     "label": "Parcours A",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "93 km",
+    "num": 89,
+    "garmin": "https://connect.garmin.com/app/course/537306165"
   },
   {
     "date": "26 septembre",
     "label": "Parcours B",
-    "km": " km",
-    "num": 100,
-    "garmin": "https://connect.garmin.com/app/course/"
+    "km": "84 km",
+    "num": 90,
+    "garmin": "https://connect.garmin.com/app/course/537306416"
   }
 ]
